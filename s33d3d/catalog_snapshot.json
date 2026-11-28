@@ -1,0 +1,851 @@
+{
+ "format": "JFCAT1",
+ "generated": "2026-11-27T00:18:50+00:00",
+ "source": "catalog.json",
+ "apps": [
+  {
+   "id": "google-chrome",
+   "name": "Google Chrome",
+   "category": "Browsers",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 1,
+   "rank_techs": 14,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Google.Chrome",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "google-chrome"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "mozilla-firefox",
+   "name": "Mozilla Firefox",
+   "category": "Browsers",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 2,
+   "rank_techs": 15,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Mozilla.Firefox",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "firefox"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "vlc",
+   "name": "VLC Media Player",
+   "category": "Media",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 3,
+   "rank_techs": 16,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "VideoLAN.VLC",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "vlc"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify",
+   "category": "Media",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 4,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Spotify.Spotify",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "spotify"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "category": "Communication",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 5,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Zoom.Zoom",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "zoom"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "discord",
+   "name": "Discord",
+   "category": "Communication",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 6,
+   "rank_techs": 17,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Discord.Discord",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "discord"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "steam",
+   "name": "Steam",
+   "category": "Gaming",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 7,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Valve.Steam",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "steam"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "7zip",
+   "name": "7-Zip",
+   "category": "Utilities",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 8,
+   "rank_techs": 3,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "7zip.7zip",
+     "silent_args": []
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "libreoffice",
+   "name": "LibreOffice",
+   "category": "Office",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 9,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "TheDocumentFoundation.LibreOffice",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "libreoffice"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "adobe-acrobat-reader",
+   "name": "Adobe Acrobat Reader",
+   "category": "Office",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 10,
+   "rank_techs": 18,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Adobe.Acrobat.Reader.64-bit",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "adobe-acrobat-reader"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "itunes",
+   "name": "Apple iTunes / Devices",
+   "category": "Media",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 11,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Apple.iTunes",
+     "silent_args": []
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "whatsapp",
+   "name": "WhatsApp",
+   "category": "Communication",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 12,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Meta.WhatsApp",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "whatsapp"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "signal",
+   "name": "Signal",
+   "category": "Communication",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 13,
+   "rank_techs": 19,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "OpenWhisperSystems.Signal",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "signal"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "obs-studio",
+   "name": "OBS Studio",
+   "category": "Media",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 14,
+   "rank_techs": 10,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "OBSProject.OBSStudio",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "obs-studio"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "sharex",
+   "name": "ShareX",
+   "category": "Utilities",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 15,
+   "rank_techs": 20,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "ShareX.ShareX",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "powertoys",
+   "name": "Microsoft PowerToys",
+   "category": "Utilities",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 16,
+   "rank_techs": 11,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Microsoft.PowerToys",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "qbittorrent",
+   "name": "qBittorrent",
+   "category": "Utilities",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 17,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "qBittorrent.qBittorrent",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "qbittorrent"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "epic-games-launcher",
+   "name": "Epic Games Launcher",
+   "category": "Gaming",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 18,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "EpicGames.EpicGamesLauncher",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "epic-games"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "malwarebytes",
+   "name": "Malwarebytes",
+   "category": "Security",
+   "tabs": [
+    "users",
+    "techs"
+   ],
+   "rank_users": 19,
+   "rank_techs": 8,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Malwarebytes.Malwarebytes",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "malwarebytes"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "google-drive",
+   "name": "Google Drive",
+   "category": "Office",
+   "tabs": [
+    "users"
+   ],
+   "rank_users": 20,
+   "rank_techs": null,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Google.GoogleDrive",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "google-drive"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "vscode",
+   "name": "Visual Studio Code",
+   "category": "Development",
+   "tabs": [
+    "techs",
+    "users"
+   ],
+   "rank_users": 21,
+   "rank_techs": 1,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Microsoft.VisualStudioCode",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "visual-studio-code"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "git",
+   "name": "Git",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 2,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Git.Git",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "git"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "notepadplusplus",
+   "name": "Notepad++",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 4,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Notepad++.Notepad++",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "putty",
+   "name": "PuTTY",
+   "category": "Networking",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 5,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "PuTTY.PuTTY",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "winscp",
+   "name": "WinSCP",
+   "category": "Networking",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 6,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "WinSCP.WinSCP",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "anydesk",
+   "name": "AnyDesk",
+   "category": "Remote Support",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 7,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "AnyDeskSoftwareGmbH.AnyDesk",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "anydesk"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "rustdesk",
+   "name": "RustDesk",
+   "category": "Remote Support",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 9,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "RustDesk.RustDesk",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "rustdesk"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "sysinternals",
+   "name": "Sysinternals Suite",
+   "category": "Diagnostics",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 12,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Microsoft.Sysinternals",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "wiztree",
+   "name": "WizTree",
+   "category": "Diagnostics",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 13,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "AntibodySoftware.WizTree",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "windows-terminal",
+   "name": "Windows Terminal",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 21,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Microsoft.WindowsTerminal",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "iterm2",
+   "name": "iTerm2",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 22,
+   "platforms": {
+    "mac": {
+     "kind": "brew",
+     "ref": "iterm2"
+    }
+   },
+   "note": "Mac only",
+   "tier": "catalog"
+  },
+  {
+   "id": "rectangle",
+   "name": "Rectangle",
+   "category": "Utilities",
+   "tabs": [
+    "techs",
+    "users"
+   ],
+   "rank_users": 22,
+   "rank_techs": 23,
+   "platforms": {
+    "mac": {
+     "kind": "brew",
+     "ref": "rectangle"
+    }
+   },
+   "note": "Mac only",
+   "tier": "catalog"
+  },
+  {
+   "id": "rufus",
+   "name": "Rufus",
+   "category": "Imaging",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 24,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Rufus.Rufus",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only; portable - recipe is copy-only",
+   "tier": "catalog"
+  },
+  {
+   "id": "ventoy",
+   "name": "Ventoy",
+   "category": "Imaging",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 25,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Ventoy.Ventoy",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "advanced-ip-scanner",
+   "name": "Advanced IP Scanner",
+   "category": "Networking",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 26,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Famatech.AdvancedIPScanner",
+     "silent_args": []
+    }
+   },
+   "note": "Windows only",
+   "tier": "catalog"
+  },
+  {
+   "id": "wireshark",
+   "name": "Wireshark",
+   "category": "Networking",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 27,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "WiresharkFoundation.Wireshark",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "wireshark"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "python3",
+   "name": "Python 3",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 28,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Python.Python.3.12",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "python"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "nodejs",
+   "name": "Node.js LTS",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 29,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "OpenJS.NodeJS.LTS",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "node"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "docker-desktop",
+   "name": "Docker Desktop",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 30,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Docker.DockerDesktop",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "docker"
+    }
+   },
+   "tier": "catalog"
+  },
+  {
+   "id": "postman",
+   "name": "Postman",
+   "category": "Development",
+   "tabs": [
+    "techs"
+   ],
+   "rank_users": null,
+   "rank_techs": 31,
+   "platforms": {
+    "windows": {
+     "kind": "winget",
+     "ref": "Postman.Postman",
+     "silent_args": []
+    },
+    "mac": {
+     "kind": "brew",
+     "ref": "postman"
+    }
+   },
+   "tier": "catalog"
+  }
+ ]
+}
