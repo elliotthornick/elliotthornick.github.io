@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tr@kt0r B3@m — JaeForge</title>
+<meta name="description" content="Tr@kt0r B3@m gives your AI agent hands on your own Windows PC: commands, background jobs, and file transfer inside one jailed folder, over Tailscale only. 14-day free trial, then $29.99 one-time.">
+<link rel="icon" type="image/png" href="assets/icons/gassy-capys.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="JaeForge — home">Jae<span class="wm-forge">Forge</span></a>
+    <nav aria-label="Site">
+      <ul class="nav-list">
+        <li><a href="index.html#apps">Apps</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/support.html">Support</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="back-link"><a href="index.html#tools">← All projects</a></p>
+    <section class="app-hero-inner accent-magenta" aria-labelledby="app-name">
+      <div class="app-icon-frame app-icon-frame-lg"><div class="app-icon-text" aria-hidden="true">TB</div></div>
+      <div class="app-hero-text">
+        <h1 id="app-name">Tr@kt0r B3@m</h1>
+        <p class="app-tagline">Hands for your AI agent — on your own machine.</p>
+        <p class="app-badge-row"><span class="badge badge-dev">In Testing</span></p>
+        <p class="app-price">$29.99 one-time · 14-day free trial · Windows</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="app-detail wrap accent-magenta">
+    <div class="app-copy">
+      <p>Most AI assistants can only talk about work. Tr@kt0r B3@m is a single small program that lets your agent <em>do</em> it — on your own Windows PC. While it runs, your agent can run commands, run long background jobs, and move files back and forth, inside <strong>one folder only</strong>: the workspace that appears next to the program. It listens only on your Tailscale address — never the open internet — and answers only to a pairing token you hand out. Every action prints live in the console window and lands in an audit log. Closing the window is the kill switch: no window, no agent, no access.</p>
+
+      <h2>How the trial and license work</h2>
+      <ul class="feature-list">
+        <li><strong>14 days free, full function</strong> — every endpoint, nothing held back; the console counts the days down</li>
+        <li><strong>Then $29.99, once</strong> — introductory price, one-time payment, no subscription</li>
+        <li><strong>No accounts, no phone-home</strong> — a license is a signed file, verified on your machine; there is no activation server</li>
+        <li><strong>Locked to one machine, movable by you</strong> — the license names your PC's fingerprint; when you change machines, you transfer it yourself with a proof only the license file can make (up to 4 transfers a year)</li>
+        <li><strong>Expired means paused, not punished</strong> — the console still opens and explains itself; work requests are refused until a license arrives</li>
+      </ul>
+
+      <h2>Before you run it: the signing warning</h2>
+      <p>Tr@kt0r B3@m is <strong>not code-signed yet</strong>. The first time you launch it, Windows SmartScreen will likely say <strong>"Windows protected your PC"</strong> and name the publisher as unknown. That warning is honest: Microsoft has no signed identity on file for this file. So don't trust the prompt — <strong>check the file yourself</strong>. Verify the download's SHA-256 (PowerShell: <code>Get-FileHash .\TraktorB3am-v1.zip -Algorithm SHA256</code>), and the exe's hash inside it against the README. If a hash doesn't match, delete the file. If it matches and you choose to run it: <strong>More info → Run anyway</strong>.</p>
+      <ul class="feature-list">
+        <li><strong>TraktorB3am-v1.zip SHA-256</strong> — <code>5666c07e29d9c6c7f18bf8dab2768fbeb5c8be1f631680313820c5884831c5bd</code></li>
+        <li><strong>TraktorB3am.exe (1.1) SHA-256</strong> — <code>557c1da6dae44c6c0d405a98d11a3ef6e987fa2626fe98d6bf11a8477ca32073</code></li>
+      </ul>
+
+      <p><a class="btn btn-primary" href="https://jaeforge.com/s33d3d/downloads/TraktorB3am-v1.zip">Download Tr@kt0r B3@m 1.1</a></p>
+      <p>Windows only. Requires Tailscale (free) on the PC and on whatever device your agent reaches it from. Built for AI agents to operate; a person installs it and hands over the token.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-links">
+      <a href="https://elliotthornick.github.io/app-support/support.html">Support</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy Policy</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:support@jaeforge.com">support@jaeforge.com</a>
+    </p>
+    <p class="footer-credits">Elliott Hornick — Creator, design &amp; direction · Spark-e — Lead Programmer</p>
+    <p class="footer-copy">© 2026 Elliott Hornick</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
