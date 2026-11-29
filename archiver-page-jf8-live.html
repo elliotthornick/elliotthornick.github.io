@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- LIVE PAGE — JaeForge Archiver, JF8 / product Version 3. Prepared Nov 28, 2026
+     as the JF8 update of the Nov 27 JF7 draft (both drafts kept unedited as
+     history); cleared for publication Nov 29, 2026 after the productized
+     Archiver re-verified every number on this page under both of its engines
+     (compressor/app/VERIFY-JF8-RESULTS.md, incl. the post-integration record).
+     Claim doctrine (Elliott, Nov 28): no ranking claims — the board shows who we
+     beat (stamped, append-only) and the NEXT TARGET; the table speaks.
+     Spec (Elliott, Nov 27): FULL measured table including who beats us, presented as a
+     RACE — leaderboard ordered by ratio, corpus + mode named, our row highlighted,
+     entry directly above us labeled NEXT TARGET, passed rivals keep their rows with
+     a passed marker and date (append-only history, never rewritten).
+     Numbers: ~/workspace/compressor/FRONTIER-RESEARCH-2026-11-27.md and
+     ~/workspace/compressor/v4-lab/H1PRIME-RESULTS.md. Corpus: 38 source-code files,
+     1,018,032 bytes (Swift / Lua / Python), SHA-256-verified round trips.
+     The download link below expects jf-archiver-v3.zip at downloads/ in the
+     site root — publish the zip in the same commit (see GO-LIVE-CHECKLIST.md). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JaeForge Archiver — JaeForge</title>
+<meta name="description" content="The JaeForge Archiver is a free file archiver powered by JaeForge's own compression engine — a codec designed in-house that beat gzip and bzip2 on source code in head-to-head benchmarks.">
+<link rel="icon" type="image/png" href="assets/icons/gassy-capys.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="JaeForge — home">Jae<span class="wm-forge">Forge</span></a>
+    <nav aria-label="Site">
+      <ul class="nav-list">
+        <li><a href="index.html#apps">Apps</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/support.html">Support</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="back-link"><a href="index.html#tools">← All projects</a></p>
+    <section class="app-hero-inner accent-yellow" aria-labelledby="app-name">
+      <div class="app-icon-frame app-icon-frame-lg"><div class="app-icon-text" aria-hidden="true">JfA</div></div>
+      <div class="app-hero-text">
+        <h1 id="app-name">JaeForge Archiver</h1>
+        <p class="app-tagline">Our own compression engine, in a box.</p>
+        <p class="app-badge-row"><span class="badge badge-dev">Version 3</span></p>
+        <p class="app-price">Free · Windows &amp; Mac</p>
+        <p class="app-price"><a href="downloads/jf-archiver-v3.zip">Download the Archiver — v3 (.zip, 3.8 MB)</a></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="app-detail wrap accent-yellow">
+    <div class="app-copy">
+      <p>Most archivers wrap somebody else's algorithm. The JaeForge Archiver runs an engine designed and built here from first principles: instead of storing a file, it stores a <em>prediction</em> of the file plus the correction. This page is the race that engine is running — the full measured table, including everyone still ahead of us. Nothing here is cherry-picked, and passed rivals stay on the board.</p>
+
+      <h2>The race — whole-codebase mode</h2>
+      <p>Corpus: 38 source-code files, 1,018,032 bytes (Swift, Lua, Python), compressed as one stream. Smaller is better. Measured Nov 26–28, 2026, and re-verified in the shipping Archiver (Version 3) on Nov 29, 2026; all JaeForge results are SHA-256-verified lossless round trips. cmix was built from its official source and measured on this same corpus Nov 28, 2026, round-trip hash identical.</p>
+      <table class="benchmark-table">
+        <thead><tr><th>Engine</th><th>Size</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>cmix v21</td><td>12.01%</td><td>The frontier — standing target</td></tr>
+          <tr><td>paq8px v217</td><td>12.20%</td><td><strong>← NEXT TARGET</strong></td></tr>
+          <tr class="benchmark-ours"><td><strong>JaeForge JF8</strong></td><td><strong>15.04%</strong></td><td><strong>Us</strong></td></tr>
+          <tr><td>zpaq 7.15</td><td>15.81%</td><td>✓ Passed — Nov 28, 2026</td></tr>
+          <tr><td>Kanzi 2.6.0</td><td>16.05%</td><td>✓ Passed — Nov 28, 2026</td></tr>
+          <tr><td>BSC</td><td>18.81%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>bzip3 (raw, no JaeForge engine)</td><td>18.83%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>brotli (raw)</td><td>20.16%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>bzip2</td><td>20.26%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>7-Zip (LZMA2)</td><td>20.42%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>zstd</td><td>20.96%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>gzip</td><td>25.11%</td><td>✓ Passed — Nov 26, 2026</td></tr>
+        </tbody>
+      </table>
+
+      <h2>The race — per-file mode</h2>
+      <p>Same corpus, each file compressed on its own, sizes averaged. Measured Nov 26–28, 2026. The frontier engines above (cmix, paq8px) have not yet been measured in per-file mode, so no per-file row is claimed for them either way.</p>
+      <table class="benchmark-table">
+        <thead><tr><th>Engine</th><th>Size</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr class="benchmark-ours"><td><strong>JaeForge JF8</strong></td><td><strong>17.15%</strong></td><td><strong>Us</strong></td></tr>
+          <tr><td>Kanzi 2.6.0</td><td>21.22%</td><td>✓ Passed — Nov 28, 2026</td></tr>
+          <tr><td>brotli (raw)</td><td>23.08%</td><td>✓ Passed — Nov 28, 2026</td></tr>
+          <tr><td>BSC</td><td>23.60%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>bzip3 (raw)</td><td>23.99%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>bzip2</td><td>24.41%</td><td>✓ Passed — Nov 27, 2026</td></tr>
+          <tr><td>gzip</td><td>27.0%</td><td>✓ Passed — Nov 26, 2026</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Honest scope:</strong> the win is on source code. Two research-grade compressors (cmix, paq8px) still finish ahead in whole-codebase mode — they're on the board above, and they're the targets, in order. No ranking is claimed here; the board simply shows who has been passed, and when.</p>
+
+      <h2>Features</h2>
+      <ul class="feature-list">
+        <li><strong>Archive whole folders</strong> — one file out, manifest included, every extracted file verified against its hash</li>
+        <li><strong>Store-if-smaller</strong> — files that don't compress are stored raw, never bloated</li>
+        <li><strong>Free</strong> — no accounts, no subscriptions, no gates; good tools should travel</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-links">
+      <a href="https://elliotthornick.github.io/app-support/support.html">Support</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy Policy</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:support@jaeforge.com">support@jaeforge.com</a>
+    </p>
+    <p class="footer-credits">Elliott Hornick — Creator, design &amp; direction · Spark-e — Lead Programmer</p>
+    <p class="footer-copy">© 2026 Elliott Hornick</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
