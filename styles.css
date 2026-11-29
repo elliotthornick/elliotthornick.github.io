@@ -146,6 +146,10 @@ a:focus-visible, .btn:focus-visible {
 }
 .tile-chip:nth-child(odd) { transform: rotate(-3deg); }
 .tile-chip:nth-child(even) { transform: rotate(3deg); }
+.tile-logo {
+     width: 46px; height: 46px; border-radius: 10px;
+     align-self: center;
+}
 .chip-cyan {
   color: #c9f8ff; border-color: var(--cyan);
   text-shadow: 0 0 6px rgba(0, 229, 255, 0.9);
