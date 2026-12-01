@@ -1,6 +1,6 @@
 {
  "format": "JFCAT1",
- "generated": "2026-11-27T00:18:50+00:00",
+ "generated": "2026-12-01T18:33:46+00:00",
  "source": "catalog.json",
  "apps": [
   {
@@ -848,7 +848,7 @@
    "tier": "catalog"
   },
   {
-     "category": "Tools 4 AI",
+   "category": "Tools 4 AI",
    "description": "Single-file Windows server that gives an AI agent hands on your own PC: run commands, background jobs, and file transfer inside one jailed workspace folder, reachable only over your Tailscale network and only with a pairing token you hand out. Console window is the kill switch; every action is audit-logged. 14-day free trial with full function, then $29.99 one-time; the license is a signed file locked to one machine (verify locally, no accounts, no phone-home) and the owner can transfer it to a new machine. Note: the exe is not code-signed yet, so Windows SmartScreen will warn on first run - verify the SHA-256 hash in the README before choosing Run anyway.",
    "id": "traktor-b3am",
    "name": "Tr@kt0r B3@m",
@@ -860,16 +860,16 @@
      "sha256": "5666c07e29d9c6c7f18bf8dab2768fbeb5c8be1f631680313820c5884831c5bd",
      "silent_args": [],
      "url": "https://jaeforge.com/s33d3d/downloads/TraktorB3am-v1.zip"
-    },
+    }
    },
    "rank_techs": null,
    "rank_users": null,
    "tabs": [
     "users",
     "techs"
- ],
-   "version": "1.1"
+   ],
+   "version": "1.1",
+   "tier": "catalog"
   }
-}
-
+ ]
 }
