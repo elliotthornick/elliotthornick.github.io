@@ -5,7 +5,7 @@
 ## Apps
 
 - [iControl Snap](https://jaeforge.com/icontrol-snap.html): Your game controller becomes your camera remote — shutter, zoom, and shooting modes without touching the phone. Plus a teleprompter, filters, time-lapse, panorama, and LiDAR 3D scanning. On the App Store.
-- [RPR: Roll Punch Repeat](https://jaeforge.com/rpr.html): A boxing trainer that generates punch combinations from dice rolls and runs timed rounds with callouts and music. In review.
+- [RPR: Roll Punch Repeat](https://jaeforge.com/rpr.html): A boxing trainer that generates punch combinations from dice rolls and runs timed rounds with callouts and music. On the App Store.
 - [Gassy Capys](https://jaeforge.com/gassy-capys.html): One tap flies the capybara — a feather-light arcade game about threading a very gassy capybara through the trees. On the App Store.
 - [NetDeckR](https://jaeforge.com/netdeckr.html): Your Magic: The Gathering collection, organized — build decks, track what you own, follow live card prices. In development.
 - [Tap It!](https://jaeforge.com/tap-it.html): A roguelike card tournament — every run deals a freshly generated deck; win your matches or the run ends. In development.
