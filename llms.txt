@@ -10,12 +10,25 @@
 - [NetDeckR](https://jaeforge.com/netdeckr.html): Your Magic: The Gathering collection, organized — build decks, track what you own, follow live card prices. In development.
 - [Tap It!](https://jaeforge.com/tap-it.html): A roguelike card tournament — every run deals a freshly generated deck; win your matches or the run ends. In development.
 - [GamR](https://jaeforge.com/gamr.html): Find your people, play your games — a location-based finder for gaming groups. In development.
+- [JF PDF Editor](https://jaeforge.com/jf-pdf-editor.html): JF PDF Editor is a PDF editing app for iOS — open, edit, and manage your PDF documents on your phone. In development.
+- [Spark-e](https://jaeforge.com/spark-e.html): Spark-e is an offline AI assistant app — no cloud dependency. The assistant runs on your device, so it works anywhere and your conversations stay yours. In development.
+- [Boxing Yahtzee](https://jaeforge.com/boxing-yahtzee.html): Boxing Yahtzee is a boxing combo trainer crossed with a dice game — roll the dice, build your combo, throw it. Fullscreen and fast. In development.
+- [Cyber Jump](https://jaeforge.com/cyber-jump.html): Cyber Jump is a small web game reviving classic mechanics, with Elliott's own music as the soundtrack. In development.
+- [Skibidi Doo Bop](https://jaeforge.com/skibidi-doo-bop.html): Skibidi Doo Bop is a small web game reviving classic mechanics, with Elliott's own music as the soundtrack. In development.
+- [Muscles and Magic Coaching Apps](https://jaeforge.com/muscles-and-magic.html): Workout and nutrition coaching apps under the Muscles and Magic brand — training and fuel, coached from your phone. In development.
+- [uGamR](https://jaeforge.com/ugamr.html): uGamR helps you find gaming groups and people to play with — no demographics, and your profile and photos stay on your device, not on a server. In development.
+- [MeetU](https://jaeforge.com/meetu.html): MeetU is a dating app built on honest filters. Your profile and photos live on your device — there is no upload path to a server. In development.
+- [Backbone](https://jaeforge.com/backbone.html): Backbone verifies that you are you, right on your phone: scan your ID, take a selfie, answer a voice challenge. It all happens on-device. In development.
+- [B.R.A.I.N.-U](https://jaeforge.com/brain-u.html): B.R.A.I.N.-U is JaeForge's personal AI app — a Brain of your own that runs on your own machines: desktop, iPad, and iPhone. In development.
+- [$+@¥](https://jaeforge.com/stay.html): $+@¥ (read “STAY”) rewards the time you spend with the shops you love. Your attention earns — and your data stays yours. We sell dwell, not data. In development.
 
 ## Tools for agents
 
 - [Tr@kt0r B3@m](https://jaeforge.com/traktor-b3am.html): Hands for your AI agent, on your own PC — one small program lets your agent run commands, background jobs, and file transfers inside a single jailed folder. Tailscale only, pairing token, full audit log. 14-day free trial, then $29.99 once. Buy: https://buy.stripe.com/7sY8wR3zY81VbMigtr1oI00
 - [S33D3D](https://jaeforge.com/s33d3d.html): Set up a computer once, then seed that setup anywhere — pick your programs a single time and S33D3D installs them on a new machine, carries them on USB, or serves them to a whole bench at once. Available.
 - [JaeForge Archiver](https://jaeforge.com/archiver.html): A file archiver powered by JaeForge's own compression engine (JF8) — on a source-code corpus it reaches 15.04%, beating zpaq, Kanzi, BSC, bzip3 and brotli head-to-head. Free. Download: https://jaeforge.com/downloads/jf-archiver-v3.zip
+- [C0-L@b](https://jaeforge.com/c0-lab.html): C0-L@b is a collaboration tool where every contribution is signed and verifiable — you always know who wrote what, and that it hasn't been changed. In development.
+- [H@$H-$!GN](https://jaeforge.com/hash-sign.html): H@$H-$!GN is a small tool for hashing and signing files — prove a file is exactly the file you meant to send, and that it came from you. In development.
 
 ## Manga
 

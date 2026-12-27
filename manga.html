@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manga | JaeForge</title>
+<meta name="description" content="JaeForge's manga series — King's Blood, a were-liger epic free to read online, and Agent B.R.A.I.N., a battle for the digital world, in development.">
+<link rel="stylesheet" href="styles.css?v=3">
+<link rel="canonical" href="https://jaeforge.com/manga.html">
+<meta property="og:title" content="Manga | JaeForge">
+<meta property="og:description" content="JaeForge's manga series — King's Blood, free to read online, and Agent B.R.A.I.N., in development.">
+<meta property="og:url" content="https://jaeforge.com/manga.html">
+<meta property="og:type" content="website">
+<style>
+.manga-head{padding:44px 0 6px}
+.manga-head h1{margin:0 0 8px;font-size:clamp(2.1rem,5.5vw,3.1rem);font-weight:900;line-height:1.08;text-shadow:0 0 16px rgba(0,229,255,.28)}
+.manga-head .lede{color:var(--muted);font-size:1.1rem;margin:0;max-width:720px}
+.tab-bar{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 8px}
+.tab-btn{display:inline-block;padding:11px 24px;border-radius:999px;font:inherit;font-weight:800;letter-spacing:.03em;cursor:pointer;color:var(--muted);background:rgba(0,0,0,.35);border:2px solid rgba(130,195,255,.25);transition:box-shadow 160ms ease,color 160ms ease,border-color 160ms ease}
+.tab-btn:hover{color:var(--yellow);border-color:var(--yellow)}
+.tab-btn:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+.tab-btn[aria-selected="true"]{color:#03222b;background:linear-gradient(180deg,#57f4ff,#00c9e6);border-color:transparent;box-shadow:0 0 16px rgba(0,229,255,.5)}
+.js .tab-panel{display:none}
+.js .tab-panel.active{display:block}
+.series-block{padding:26px 0 64px}
+.series-block h2{font-size:clamp(1.7rem,4.5vw,2.3rem);font-weight:900;margin:0 0 6px;line-height:1.15;text-shadow:0 0 14px rgba(0,229,255,.25)}
+.series-premise{font-size:1.18rem;font-weight:700;margin:0 0 14px}
+.series-block p{color:var(--muted);font-size:1.05rem;margin:0 0 16px;max-width:840px}
+.series-block p strong{color:var(--text)}
+.release-list{list-style:none;margin:8px 0 10px;padding:0;display:grid;gap:10px;max-width:840px}
+.release-list li{color:var(--muted);font-size:1.02rem;background:linear-gradient(168deg,rgba(255,255,255,.035),rgba(255,255,255,.012));border:1px solid rgba(130,195,255,.14);border-left:3px solid var(--cyan);border-radius:12px;padding:12px 16px}
+.release-list li strong{color:var(--text)}
+.release-list .badge{margin-left:10px;vertical-align:2px}
+.anime-note{max-width:840px;margin-top:26px;border:1px solid rgba(255,233,61,.3);border-radius:12px;padding:14px 18px;background:linear-gradient(168deg,rgba(255,255,255,.035),rgba(255,255,255,.012))}
+.anime-note p{margin:0}
+.anime-note strong{color:var(--text)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="index.html" aria-label="JaeForge — home">Jae<span class="wm-forge">Forge</span></a>
+    <nav aria-label="Site">
+      <ul class="nav-list">
+        <li><a href="index.html#apps">Apps</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="manga.html" aria-current="page">Manga</a></li>
+        <li><a href="books.html">Books</a><a href="music.html">Music</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/support.html">Support</a></li>
+        <li><a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <p class="back-link"><a href="index.html">← JaeForge home</a></p>
+    <div class="manga-head">
+      <h1>Manga</h1>
+      <p class="lede">The series JaeForge drops, all in one place. Pick a series to see what is out, what is next, and where to read it.</p>
+    </div>
+
+    <div class="tab-bar" role="tablist" aria-label="Manga series">
+      <button class="tab-btn" role="tab" id="tab-kings-blood" aria-controls="panel-kings-blood" aria-selected="true" data-tab="panel-kings-blood">King's Blood</button>
+      <button class="tab-btn" role="tab" id="tab-agent-brain" aria-controls="panel-agent-brain" aria-selected="false" data-tab="panel-agent-brain">Agent B.R.A.I.N.</button>
+    </div>
+
+    <section class="tab-panel active" id="panel-kings-blood" role="tabpanel" aria-labelledby="tab-kings-blood">
+      <div class="series-block">
+        <h2>King's Blood</h2>
+        <p class="series-premise">A were-liger epic. No magic — all biology.</p>
+        <p>Drawn in black and white with one law: everything is desaturated — except the blood. Blood is always bright. New manga episodes land <strong>Mondays and Fridays</strong>.</p>
+        <ul class="release-list">
+          <li><strong>Episode 1 — “The Slaughter”</strong><span class="badge badge-live">Live</span><br>24 pages · Free to read online · Also on Kindle ($1.99)<br><a href="kings-blood/episode-1.html">Read Episode 1 free</a> · <a href="kings-blood.html">Series page</a></li>
+          <li><strong>Episode 2 — “The Wild”</strong><span class="badge badge-review">In production</span><br>The mountain comes down. The story continues.</li>
+        </ul>
+        <div class="anime-note">
+          <p><strong>King's Blood — the anime:</strong> Episode 1 is in production, with new versions arriving on Wednesdays.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-agent-brain" role="tabpanel" aria-labelledby="tab-agent-brain">
+      <div class="series-block">
+        <h2>Agent B.R.A.I.N.</h2>
+        <p class="series-premise">A battle for the digital world, fought inside the machines everyone carries.</p>
+        <p>Agent B.R.A.I.N. lives mostly inside phones, the internet, and computers — a world of agents, daemons, and one chained intelligence that wants out. Earnest, open-ended, and built to run.</p>
+        <ul class="release-list">
+          <li><strong>Agent B.R.A.I.N. — the manga</strong><span class="badge badge-dev">Upcoming</span><br>In development now. No releases yet — watch this space.</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-links">
+      <a href="https://elliotthornick.github.io/app-support/support.html">Support</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://elliotthornick.github.io/app-support/privacy.html">Privacy Policy</a>
+      <span aria-hidden="true">·</span>
+      <a href="mailto:support@jaeforge.com">support@jaeforge.com</a>
+    </p>
+    <p class="footer-links footer-socials">
+      <a href="https://x.com/jaeforge" target="_blank" rel="noopener">X</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.facebook.com/profile.php?id=61597103413988" target="_blank" rel="noopener">Facebook</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.youtube.com/@TheIndomitableJaeForge" target="_blank" rel="noopener">YouTube</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.instagram.com/TheIndomitableJaeForge" target="_blank" rel="noopener">Instagram</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.threads.net/@TheIndomitableJaeForge" target="_blank" rel="noopener">Threads</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.tiktok.com/@jaeforge" target="_blank" rel="noopener">TikTok</a>
+    </p>
+    <p class="footer-credits">Elliott Hornick — Creator, design &amp; direction · Spark-e — Lead Programmer</p>
+    <p class="footer-copy">© 2026 Elliott Hornick</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  var buttons = document.querySelectorAll(".tab-btn[data-tab]");
+  var panels = document.querySelectorAll(".tab-panel");
+  function activate(id) {
+    buttons.forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-tab") === id ? "true" : "false"); });
+    panels.forEach(function (p) { p.classList.toggle("active", p.id === id); });
+  }
+  buttons.forEach(function (b) {
+    b.addEventListener("click", function () {
+      activate(b.getAttribute("data-tab"));
+      if (window.history && history.replaceState) { history.replaceState(null, "", "#" + b.getAttribute("data-tab").replace("panel-", "")); }
+    });
+  });
+  var hash = window.location.hash.replace("#", "panel-");
+  if (hash && document.getElementById(hash)) { activate(hash); }
+})();
+</script>
+<script src="script.js"></script>
+</body>
+</html>
