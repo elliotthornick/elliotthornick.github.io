@@ -1,25 +1,232 @@
-{"publisher":{"name":"JaeForge","founder":"Elliott Hornick","site":"https://jaeforge.com","support_email":"support@jaeforge.com","tagline":"Apps 4 You and Tools 4 Your Agent"},"products":[
-{"id":"icontrol-snap","name":"iControl Snap","page":"https://jaeforge.com/icontrol-snap.html","platform":"iOS","status":"available","price":"Free download; Pro $19.99","summary":"Your game controller becomes your camera remote — shutter, zoom, shooting modes, teleprompter, filters, time-lapse, panorama, LiDAR 3D scanning.","acquire":{"type":"app-store","url":"https://apps.apple.com/app/id6837736080"}},
-{"id":"rpr","name":"RPR: Roll Punch Repeat","page":"https://jaeforge.com/rpr.html","platform":"iOS","status":"available","price":"Free download; Remove Ads $9.99","summary":"A boxing trainer that generates punch combinations from dice rolls and runs timed rounds with callouts and music.","acquire":{"type":"app-store","url":"https://apps.apple.com/app/id6837738972"}},
-{"id":"gassy-capys","name":"Gassy Capys","page":"https://jaeforge.com/gassy-capys.html","platform":"iOS","status":"available","price":"Free download; Remove Ads one-time $0.99","summary":"One tap flies the capybara — a feather-light arcade game about threading a very gassy capybara through the trees.","acquire":{"type":"app-store","url":"https://apps.apple.com/app/id6837736713"}},
-{"id":"netdeckr","name":"NetDeckR","page":"https://jaeforge.com/netdeckr.html","platform":"iOS","status":"in-development","price":"Free download; Pro $3.99/month","summary":"Your Magic: The Gathering collection, organized — build decks, track what you own, follow live card prices.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"tap-it","name":"Tap It!","page":"https://jaeforge.com/tap-it.html","platform":"iOS","status":"in-development","price":null,"summary":"A roguelike card tournament — every run deals a freshly generated deck; win your matches or the run ends.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"gamr","name":"GamR","page":"https://jaeforge.com/gamr.html","platform":"iOS","status":"in-development","price":null,"summary":"Find your people, play your games — a location-based finder for gaming groups.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"traktor-b3am","name":"Tr@kt0r B3@m","page":"https://jaeforge.com/traktor-b3am.html","platform":"Windows","status":"available","price":"$29.99 one-time after a 14-day free trial","summary":"Hands for your AI agent, on your own PC — run commands, background jobs, and file transfers inside a single jailed folder. Tailscale only, pairing token, full audit log.","acquire":{"type":"stripe-payment-link","url":"https://buy.stripe.com/7sY8wR3zY81VbMigtr1oI00"}},
-{"id":"s33d3d","name":"S33D3D","page":"https://jaeforge.com/s33d3d.html","platform":"Windows","status":"available","price":"Free","summary":"Set up a computer once, then seed that setup anywhere — pick your programs a single time and S33D3D installs them on a new machine, carries them on USB, or serves them to a whole bench at once.","acquire":{"type":"web-page","url":"https://jaeforge.com/s33d3d.html"}},
-{"id":"archiver","name":"JaeForge Archiver","page":"https://jaeforge.com/archiver.html","platform":"Windows","status":"available","price":"Free","summary":"A file archiver powered by JaeForge's own compression engine (JF8) — 15.04% on a source-code corpus, beating zpaq, Kanzi, BSC, bzip3 and brotli head-to-head.","acquire":{"type":"direct-download","url":"https://jaeforge.com/downloads/jf-archiver-v3.zip"}},
-{"id":"kings-blood","name":"King's Blood","page":"https://jaeforge.com/kings-blood.html","platform":"Web","status":"available","price":"Free","summary":"A serialized web manga from JaeForge — a were-liger epic in muted black and white where blood is the only bright color. No magic, all biology. Free to read online.","acquire":{"type":"web-page","url":"https://jaeforge.com/kings-blood/episode-1.html"}}
-,
-{"id":"jf-pdf-editor","name":"JF PDF Editor","page":"https://jaeforge.com/jf-pdf-editor.html","platform":"iOS","status":"in-development","price":null,"summary":"JF PDF Editor is a PDF editing app for iOS — open, edit, and manage your PDF documents on your phone.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"spark-e","name":"Spark-e","page":"https://jaeforge.com/spark-e.html","platform":"Mobile","status":"in-development","price":null,"summary":"Spark-e is an offline AI assistant app — no cloud dependency. The assistant runs on your device, so it works anywhere and your conversations stay yours.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"boxing-yahtzee","name":"Boxing Yahtzee","page":"https://jaeforge.com/boxing-yahtzee.html","platform":"Web","status":"in-development","price":null,"summary":"Boxing Yahtzee is a boxing combo trainer crossed with a dice game — roll the dice, build your combo, throw it. Fullscreen and fast.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"cyber-jump","name":"Cyber Jump","page":"https://jaeforge.com/cyber-jump.html","platform":"Web","status":"in-development","price":null,"summary":"Cyber Jump is a small web game reviving classic mechanics, with Elliott's own music as the soundtrack.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"skibidi-doo-bop","name":"Skibidi Doo Bop","page":"https://jaeforge.com/skibidi-doo-bop.html","platform":"Web","status":"in-development","price":null,"summary":"Skibidi Doo Bop is a small web game reviving classic mechanics, with Elliott's own music as the soundtrack.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"muscles-and-magic","name":"Muscles and Magic Coaching Apps","page":"https://jaeforge.com/muscles-and-magic.html","platform":"iOS","status":"in-development","price":null,"summary":"Workout and nutrition coaching apps under the Muscles and Magic brand — training and fuel, coached from your phone.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"ugamr","name":"uGamR","page":"https://jaeforge.com/ugamr.html","platform":"Mobile","status":"in-development","price":null,"summary":"uGamR helps you find gaming groups and people to play with — no demographics, and your profile and photos stay on your device, not on a server.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"meetu","name":"MeetU","page":"https://jaeforge.com/meetu.html","platform":"Mobile","status":"in-development","price":null,"summary":"MeetU is a dating app built on honest filters. Your profile and photos live on your device — there is no upload path to a server.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"backbone","name":"Backbone","page":"https://jaeforge.com/backbone.html","platform":"Mobile","status":"in-development","price":null,"summary":"Backbone verifies that you are you, right on your phone: scan your ID, take a selfie, answer a voice challenge. It all happens on-device.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"brain-u","name":"B.R.A.I.N.-U","page":"https://jaeforge.com/brain-u.html","platform":"Desktop / iPad / iPhone","status":"in-development","price":null,"summary":"B.R.A.I.N.-U is JaeForge's personal AI app — a Brain of your own that runs on your own machines: desktop, iPad, and iPhone.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"stay","name":"$+@¥","page":"https://jaeforge.com/stay.html","platform":"Web","status":"in-development","price":null,"summary":"$+@¥ (read “STAY”) rewards the time you spend with the shops you love. Your attention earns — and your data stays yours. We sell dwell, not data.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"c0-lab","name":"C0-L@b","page":"https://jaeforge.com/c0-lab.html","platform":"Windows / Mac / Linux","status":"in-development","price":null,"summary":"C0-L@b is a collaboration tool where every contribution is signed and verifiable — you always know who wrote what, and that it hasn't been changed.","acquire":{"type":"not-yet-available","url":null}},
-{"id":"hash-sign","name":"H@$H-$!GN","page":"https://jaeforge.com/hash-sign.html","platform":"Windows / Mac / Linux","status":"in-development","price":null,"summary":"H@$H-$!GN is a small tool for hashing and signing files — prove a file is exactly the file you meant to send, and that it came from you.","acquire":{"type":"not-yet-available","url":null}}]}
+{
+  "publisher": {
+    "name": "JaeForge",
+    "founder": "Elliott Hornick",
+    "site": "https://jaeforge.com",
+    "support_email": "support@jaeforge.com",
+    "tagline": "Apps 4 You and Tools 4 Your Agent"
+  },
+  "products": [
+    {
+      "id": "icontrol-snap",
+      "name": "iControl Snap",
+      "page": "https://jaeforge.com/icontrol-snap.html",
+      "platform": "iOS",
+      "status": "available",
+      "price": "Free download; Pro $19.99",
+      "summary": "Your game controller becomes your camera remote \u2014 shutter, zoom, shooting modes, teleprompter, filters, time-lapse, panorama, LiDAR 3D scanning.",
+      "acquire": {
+        "type": "app-store",
+        "url": "https://apps.apple.com/app/id6837736080"
+      }
+    },
+    {
+      "id": "rpr",
+      "name": "RPR: Roll Punch Repeat",
+      "page": "https://jaeforge.com/rpr.html",
+      "platform": "iOS",
+      "status": "available",
+      "price": "Free download; Remove Ads $9.99",
+      "summary": "A boxing trainer that generates punch combinations from dice rolls and runs timed rounds with callouts and music.",
+      "acquire": {
+        "type": "app-store",
+        "url": "https://apps.apple.com/app/id6837738972"
+      }
+    },
+    {
+      "id": "gassy-capys",
+      "name": "Gassy Capys",
+      "page": "https://jaeforge.com/gassy-capys.html",
+      "platform": "iOS",
+      "status": "available",
+      "price": "Free download; Remove Ads one-time $0.99",
+      "summary": "One tap flies the capybara \u2014 a feather-light arcade game about threading a very gassy capybara through the trees.",
+      "acquire": {
+        "type": "app-store",
+        "url": "https://apps.apple.com/app/id6837736713"
+      }
+    },
+    {
+      "id": "netdeckr",
+      "name": "NetDeckR",
+      "page": "https://jaeforge.com/netdeckr.html",
+      "platform": "iOS",
+      "status": "in-development",
+      "price": "Free download; Pro $3.99/month",
+      "summary": "Your Magic: The Gathering collection, organized \u2014 build decks, track what you own, follow live card prices.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "tap-it",
+      "name": "Tap It!",
+      "page": "https://jaeforge.com/tap-it.html",
+      "platform": "iOS",
+      "status": "in-development",
+      "price": null,
+      "summary": "A roguelike card tournament \u2014 every run deals a freshly generated deck; win your matches or the run ends.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "gamr",
+      "name": "GamR",
+      "page": "https://jaeforge.com/gamr.html",
+      "platform": "iOS",
+      "status": "in-development",
+      "price": null,
+      "summary": "Find your people, play your games \u2014 a location-based finder for gaming groups.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "traktor-b3am",
+      "name": "Tr@kt0r B3@m",
+      "page": "https://jaeforge.com/traktor-b3am.html",
+      "platform": "Windows",
+      "status": "available",
+      "price": "$29.99 one-time after a 14-day free trial",
+      "summary": "Hands for your AI agent, on your own PC \u2014 run commands, background jobs, and file transfers inside a single jailed folder. Tailscale only, pairing token, full audit log.",
+      "acquire": {
+        "type": "stripe-payment-link",
+        "url": "https://buy.stripe.com/7sY8wR3zY81VbMigtr1oI00"
+      }
+    },
+    {
+      "id": "s33d3d",
+      "name": "S33D3D",
+      "page": "https://jaeforge.com/s33d3d.html",
+      "platform": "Windows",
+      "status": "available",
+      "price": "Free",
+      "summary": "Set up a computer once, then seed that setup anywhere \u2014 pick your programs a single time and S33D3D installs them on a new machine, carries them on USB, or serves them to a whole bench at once.",
+      "acquire": {
+        "type": "web-page",
+        "url": "https://jaeforge.com/s33d3d.html"
+      }
+    },
+    {
+      "id": "archiver",
+      "name": "JaeForge Archiver",
+      "page": "https://jaeforge.com/archiver.html",
+      "platform": "Windows",
+      "status": "available",
+      "price": "Free",
+      "summary": "A file archiver powered by JaeForge's own compression engine (JF8) \u2014 15.04% on a source-code corpus, beating zpaq, Kanzi, BSC, bzip3 and brotli head-to-head.",
+      "acquire": {
+        "type": "direct-download",
+        "url": "https://jaeforge.com/downloads/jf-archiver-v3.zip"
+      }
+    },
+    {
+      "id": "kings-blood",
+      "name": "King's Blood",
+      "page": "https://jaeforge.com/kings-blood.html",
+      "platform": "Web",
+      "status": "available",
+      "price": "Free",
+      "summary": "A serialized web manga from JaeForge \u2014 a were-liger epic in muted black and white where blood is the only bright color. No magic, all biology. Free to read online.",
+      "acquire": {
+        "type": "web-page",
+        "url": "https://jaeforge.com/kings-blood/episode-1.html"
+      }
+    },
+    {
+      "id": "ugamr",
+      "name": "uGamR",
+      "page": "https://jaeforge.com/ugamr.html",
+      "platform": "Mobile",
+      "status": "in-development",
+      "price": null,
+      "summary": "uGamR helps you find gaming groups and people to play with \u2014 no demographics, and your profile and photos stay on your device, not on a server.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "meetu",
+      "name": "MeetU",
+      "page": "https://jaeforge.com/meetu.html",
+      "platform": "Mobile",
+      "status": "in-development",
+      "price": null,
+      "summary": "MeetU is a dating app built on honest filters. Your profile and photos live on your device \u2014 there is no upload path to a server.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "backbone",
+      "name": "Backbone",
+      "page": "https://jaeforge.com/backbone.html",
+      "platform": "Mobile",
+      "status": "in-development",
+      "price": null,
+      "summary": "Backbone verifies that you are you, right on your phone: scan your ID, take a selfie, answer a voice challenge. It all happens on-device.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "brain-u",
+      "name": "B.R.A.I.N.-U",
+      "page": "https://jaeforge.com/brain-u.html",
+      "platform": "Desktop / iPad / iPhone",
+      "status": "in-development",
+      "price": null,
+      "summary": "B.R.A.I.N.-U is JaeForge's personal AI app \u2014 a Brain of your own that runs on your own machines: desktop, iPad, and iPhone.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "stay",
+      "name": "$+@\u00a5",
+      "page": "https://jaeforge.com/stay.html",
+      "platform": "Web",
+      "status": "in-development",
+      "price": null,
+      "summary": "$+@\u00a5 (read \u201cSTAY\u201d) rewards the time you spend with the shops you love. Your attention earns \u2014 and your data stays yours. We sell dwell, not data.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "c0-lab",
+      "name": "C0-L@b",
+      "page": "https://jaeforge.com/c0-lab.html",
+      "platform": "Windows / Mac / Linux",
+      "status": "in-development",
+      "price": null,
+      "summary": "C0-L@b is a collaboration tool where every contribution is signed and verifiable \u2014 you always know who wrote what, and that it hasn't been changed.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    },
+    {
+      "id": "hash-sign",
+      "name": "H@$H-$!GN",
+      "page": "https://jaeforge.com/hash-sign.html",
+      "platform": "Windows / Mac / Linux",
+      "status": "in-development",
+      "price": null,
+      "summary": "H@$H-$!GN is a small tool for hashing and signing files \u2014 prove a file is exactly the file you meant to send, and that it came from you.",
+      "acquire": {
+        "type": "not-yet-available",
+        "url": null
+      }
+    }
+  ]
+}
