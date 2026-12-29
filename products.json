@@ -73,19 +73,6 @@
       }
     },
     {
-      "id": "gamr",
-      "name": "GamR",
-      "page": "https://jaeforge.com/gamr.html",
-      "platform": "iOS",
-      "status": "in-development",
-      "price": null,
-      "summary": "Find your people, play your games \u2014 a location-based finder for gaming groups.",
-      "acquire": {
-        "type": "not-yet-available",
-        "url": null
-      }
-    },
-    {
       "id": "traktor-b3am",
       "name": "Tr@kt0r B3@m",
       "page": "https://jaeforge.com/traktor-b3am.html",
