@@ -4,6 +4,10 @@
     <loc>https://jaeforge.com/ugamr.html</loc>
     <priority>0.6</priority>
   </url>
+<url>
+    <loc>https://jaeforge.com/agent-buffer.html</loc>
+    <priority>0.6</priority>
+  </url>
   <url>
     <loc>https://jaeforge.com/meetu.html</loc>
     <priority>0.6</priority>
